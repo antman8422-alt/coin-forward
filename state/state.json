@@ -1,14 +1,14 @@
 {
- "last_key": "2026-12-20 22:00:00",
+ "last_key": "2026-12-21 04:00:00",
  "live_from": "2026-09-30 21:00:00",
  "regime_now": {
-  "btc48": 0.56,
-  "c2": null,
-  "key_kst": "2026-12-21 08:00:00",
-  "mov": NaN,
-  "n": 0
+  "btc48": -2.62,
+  "c2": 1,
+  "key_kst": "2026-12-21 14:00:00",
+  "mov": 10.0,
+  "n": 30
  },
- "runs": 293,
+ "runs": 294,
  "univ": {
   "2026-09-21": [
    "BTC",
@@ -425,6 +425,38 @@
    "WLD",
    "UNI",
    "AT"
+  ],
+  "2026-12-21": [
+   "BTC",
+   "ETH",
+   "SOL",
+   "ZEC",
+   "HYPE",
+   "1000PEPE",
+   "NEAR",
+   "XRP",
+   "STRK",
+   "AAVE",
+   "LINK",
+   "WLD",
+   "LTC",
+   "ENA",
+   "TAO",
+   "UNI",
+   "SUI",
+   "AVAX",
+   "BNB",
+   "INJ",
+   "DOGE",
+   "ADA",
+   "STX",
+   "APT",
+   "OPENEDEN",
+   "ARB",
+   "BTW",
+   "JUP",
+   "TRX",
+   "PEOPLE"
   ]
  }
 }
